@@ -694,6 +694,10 @@ a { color: inherit; }
 @media (max-width: 620px) {
   .site-header { padding-left: 18px; padding-right: 18px; }
   .nav { gap: 14px; font-size: 0.86rem; }
+  .content-page .nav { gap: 8px; }
+  .content-page .site-header { padding-left: 16px; padding-right: 16px; gap: 10px; }
+  .support-hero { grid-template-columns: minmax(0, 1fr); }
+  .support-hero .button { justify-self: start; max-width: 100%; }
   .feature-grid { grid-template-columns: 1fr; }
   .actions { width: 100%; }
   .actions .button { flex: 1 1 auto; }

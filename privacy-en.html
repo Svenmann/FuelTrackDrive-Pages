@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Privacy policy for FuelTrackDrive.">
+    <title>Privacy Policy - FuelTrackDrive</title>
+    <script>
+      try {
+        const theme = localStorage.getItem("fueltrack-theme");
+        const effectiveTheme = theme === "light" || theme === "dark"
+          ? theme
+          : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.dataset.theme = theme;
+        }
+        document.documentElement.dataset.effectiveTheme = effectiveTheme;
+      } catch {}
+    </script>
+    <link rel="alternate" hreflang="de" href="https://svenmann.github.io/FuelTrackDrive-Pages/privacy.html">
+    <link rel="alternate" hreflang="en" href="https://svenmann.github.io/FuelTrackDrive-Pages/privacy-en.html">
+    <link rel="stylesheet" href="styles.css">
+    <script src="theme.js" defer></script>
+  </head>
+  <body class="content-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="FuelTrackDrive home page (German)">
+        <img src="assets/fueltrack-icon.png" alt="">
+        <span>FuelTrackDrive</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="privacy.html" hreflang="de" lang="de">Deutsch</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Change color scheme" aria-pressed="false"></button>
+      </nav>
+    </header>
+
+    <main class="page">
+      <p class="eyebrow">Privacy</p>
+      <h1>Privacy Policy</h1>
+      <p>This privacy policy explains which personal data is processed when you use FuelTrackDrive and this website.</p>
+
+      <div class="notice">
+        Last updated: December 16, 2026. FuelTrackDrive is run as a private, non-commercial project. This is a translation. If it differs from the <a href="privacy.html" hreflang="de">German version</a>, the German version applies.
+      </div>
+
+      <h2>Controller</h2>
+      <p>The controller responsible for data processing under the General Data Protection Regulation (GDPR) is:</p>
+      <p>
+        Sven Steinmann<br>
+        Gartenstr. 19<br>
+        67678 Mehlingen<br>
+        Germany<br>
+        Email: <a href="mailto:Sven.steinmann90@gmail.com">Sven.steinmann90@gmail.com</a>
+      </p>
+
+      <h2>In short</h2>
+      <ul class="privacy-list">
+        <li>FuelTrackDrive is designed to work locally and does not use its own server for app data.</li>
+        <li>No advertising or tracking SDKs are used.</li>
+        <li>Vehicle, fuel, charging and settings data is stored on your device. If iCloud is active, the app also keeps a backup in your own iCloud.</li>
+        <li>Photos and camera images of the fuel pump or a receipt are only analyzed on your device and are not saved.</li>
+        <li>Your location is only requested when you create a new entry or have the address filled in, and only if you allow access in iOS.</li>
+        <li>Support data is only processed if you choose to get in touch by email.</li>
+      </ul>
+
+      <h2>App data on your device</h2>
+      <p>FuelTrackDrive processes data that you enter or create in the app. This can include in particular:</p>
+      <ul class="privacy-list">
+        <li>Vehicle data such as vehicle name, vehicle type, drive, fuel type, license plate, home electricity price, season details and odometer readings</li>
+        <li>Fuel entries and charges, such as date, odometer reading, amount (liters, kg or kWh), total price, discount, type of fuel or energy, name and address of the gas station or charging location, notes, and whether the vehicle was filled up or fully charged</li>
+        <li>App settings such as selected units, currency, input mode and active vehicle</li>
+      </ul>
+      <p>This data is stored locally on your device and, if iCloud is active, also backed up to your iCloud (see “Automatic iCloud backup”). FuelTrackDrive does not send this app data to a server run by the developer.</p>
+      <p>The legal basis is Art. 6(1)(b) GDPR, insofar as the processing is necessary to provide the app function you requested. Where you provide optional information, processing is based on your voluntary input.</p>
+
+      <h2>Location and search for gas stations and charging stations</h2>
+      <p>FuelTrackDrive can use your location to fill in the name and address of the gas station or charging station near you. The app requests your location once when you create a new entry or have the address filled in manually. This only happens if you have allowed access in iOS. Without permission, you can enter everything yourself.</p>
+      <p>For location and map search, the app uses Apple system services such as CoreLocation, geocoding and MapKit. Apple may process location or search data in this context. FuelTrackDrive does not store a continuous location history. An entry only contains the name and address of the place as shown in the form.</p>
+      <p>The legal basis for location access is your consent under Art. 6(1)(a) GDPR. You can change or withdraw the location permission at any time in the iOS settings.</p>
+
+      <h2>Camera and photos</h2>
+      <p>You can capture the display of the fuel pump or a receipt with the camera, or choose a photo from your library. The app reads values such as amount, price, date or gas station from it and suggests them for you to accept. Text recognition runs entirely on your device. FuelTrackDrive does not save or transmit the images. From your photo library, the app only sees the photo you select.</p>
+      <p>The legal basis for camera access is your consent under Art. 6(1)(a) GDPR. You can withdraw the permission at any time in the iOS settings.</p>
+
+      <h2>Automatic iCloud backup</h2>
+      <p>If you are signed in to iCloud on your device and iCloud is active for the app, FuelTrackDrive automatically saves a backup to your own iCloud after changes. It contains vehicles, fuel entries and charges, the active vehicle and app settings, and lets you restore your data after switching or losing your device. The developer has no access to this backup. Apple’s privacy policy applies to storage in iCloud.</p>
+      <p>You can turn off iCloud for FuelTrackDrive in the iOS settings and delete existing backups in your iCloud storage settings. The legal basis is Art. 6(1)(b) GDPR.</p>
+
+      <h2>Backup, export and import</h2>
+      <p>FuelTrackDrive lets you export and import your data as a JSON file. Only you can start an export. You decide where to save this file and who to share it with.</p>
+      <p>A backup can contain vehicle data, fuel entries and charges, the active vehicle and app settings. If you send a backup to support, it may contain personal data. Please only send backups if this has been expressly agreed for troubleshooting.</p>
+
+      <h2>Support by email</h2>
+      <p>If you get in touch by email, your email address, the content of your message, any technical details you choose to include and the usual email metadata are processed. This data is used solely to handle your request.</p>
+      <p>The legal basis is Art. 6(1)(b) GDPR for questions about using the app, and Art. 6(1)(f) GDPR for the legitimate interest in answering support requests in a traceable way and preventing misuse.</p>
+      <p>Support emails are deleted as soon as they are no longer needed to handle your request, unless statutory retention obligations or legitimate interests require longer storage.</p>
+
+      <h2>Website and server logs</h2>
+      <p>This website is hosted on GitHub Pages and is available at <a href="https://svenmann.github.io/FuelTrackDrive-Pages/index.html">https://svenmann.github.io/FuelTrackDrive-Pages/index.html</a>. GitHub Pages is a service of GitHub, Inc. or GitHub B.V.</p>
+      <p>This website uses no cookies, no analytics tools and no contact form. When you visit the website, GitHub may process technically necessary access data, in particular IP address, date and time of access, requested file, amount of data transferred, browser and operating system information, and referrer URL.</p>
+      <p>This processing is technically necessary to deliver the website, ensure stability and security, and prevent misuse. The legal basis is Art. 6(1)(f) GDPR.</p>
+      <p>GitHub’s privacy policy governs how GitHub processes access data and how long it is stored. The controller does not keep separate server logs for this website.</p>
+
+      <h2>No advertising, no tracking, no profiling</h2>
+      <p>FuelTrackDrive currently uses no advertising networks, no tracking SDKs, no analytics services and no automated profiling. There is no automated decision-making within the meaning of Art. 22 GDPR.</p>
+
+      <h2>Recipients of data</h2>
+      <p>Personal data is only shared if this is necessary to provide a function, if you initiated the sharing yourself, if there is a legal obligation, or if there is a legitimate interest.</p>
+      <ul class="privacy-list">
+        <li>Apple may carry out its own data processing as part of iOS, the App Store, and location, map, iCloud and system services.</li>
+        <li>The email provider processes data when you send a support request.</li>
+        <li>GitHub processes technical access data when you visit this website through GitHub Pages.</li>
+      </ul>
+
+      <h2>Storage period and deletion</h2>
+      <p>App data stays on your device until you delete it in the app, remove the app, or manage your device or backup accordingly. You manage exported backup files and the backup in your iCloud yourself.</p>
+      <p>Support data is deleted as soon as it is no longer needed to handle your request, unless statutory retention obligations apply. The controller does not keep separate server logs for this website. GitHub’s storage periods and deletion rules apply to access data processed by GitHub.</p>
+
+      <h2>Your rights</h2>
+      <p>Under the GDPR, you have the following rights in particular:</p>
+      <ul class="privacy-list">
+        <li>Access to the personal data processed</li>
+        <li>Rectification of inaccurate data</li>
+        <li>Erasure of personal data</li>
+        <li>Restriction of processing</li>
+        <li>Data portability</li>
+        <li>Objection to processing based on legitimate interests</li>
+        <li>Withdrawal of consent with effect for the future</li>
+      </ul>
+      <p>To exercise your rights, contact <a href="mailto:Sven.steinmann90@gmail.com">Sven.steinmann90@gmail.com</a>. If you believe that the processing of your personal data violates data protection law, you also have the right to lodge a complaint with a data protection supervisory authority.</p>
+
+      <h2>Changes to this privacy policy</h2>
+      <p>This privacy policy may be updated if app functions, technical processes, legal bases or external service providers change. The current version is always available on this page.</p>
+
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 FuelTrackDrive</span>
+      <nav aria-label="Footer navigation">
+        <a href="support-en.html">Support</a>
+        <a href="privacy-en.html">Privacy</a>
+        <a href="terms.html" hreflang="de">Terms (German)</a>
+        <a href="imprint.html" hreflang="de">Legal notice (German)</a>
+      </nav>
+    </footer>
+    <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+  </body>
+</html>

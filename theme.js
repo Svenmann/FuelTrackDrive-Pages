@@ -1,6 +1,10 @@
 (function () {
   const root = document.documentElement;
   const storageKey = "fueltrack-theme";
+  const english = root.lang === "en";
+  const labels = english
+    ? { light: "Light color scheme", dark: "Dark color scheme", useLight: "Use light color scheme", useDark: "Use dark color scheme" }
+    : { light: "Helles Farbschema", dark: "Dunkles Farbschema", useLight: "Helles Farbschema aktivieren", useDark: "Dunkles Farbschema aktivieren" };
   const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
   let fallbackTheme = null;
 
@@ -40,9 +44,9 @@
       button.setAttribute("aria-pressed", effective === "dark" ? "true" : "false");
       button.setAttribute(
         "aria-label",
-        effective === "dark" ? "Helles Farbschema aktivieren" : "Dunkles Farbschema aktivieren"
+        effective === "dark" ? labels.useLight : labels.useDark
       );
-      button.title = effective === "dark" ? "Helles Farbschema" : "Dunkles Farbschema";
+      button.title = effective === "dark" ? labels.light : labels.dark;
     });
 
     document.querySelectorAll("[data-theme-image]").forEach((image) => {

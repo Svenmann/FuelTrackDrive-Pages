@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Support for FuelTrackDrive.">
+    <title>Support - FuelTrackDrive</title>
+    <script>
+      try {
+        const theme = localStorage.getItem("fueltrack-theme");
+        const effectiveTheme = theme === "light" || theme === "dark"
+          ? theme
+          : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.dataset.theme = theme;
+        }
+        document.documentElement.dataset.effectiveTheme = effectiveTheme;
+      } catch {}
+    </script>
+    <link rel="alternate" hreflang="de" href="https://svenmann.github.io/FuelTrackDrive-Pages/support.html">
+    <link rel="alternate" hreflang="en" href="https://svenmann.github.io/FuelTrackDrive-Pages/support-en.html">
+    <link rel="stylesheet" href="styles.css">
+    <script src="theme.js" defer></script>
+  </head>
+  <body class="content-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="FuelTrackDrive home page (German)">
+        <img src="assets/fueltrack-icon.png" alt="">
+        <span>FuelTrackDrive</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="support.html" hreflang="de" lang="de">Deutsch</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Change color scheme" aria-pressed="false"></button>
+      </nav>
+    </header>
+
+    <main class="page">
+      <p class="eyebrow">Support</p>
+      <h1>Help with FuelTrackDrive</h1>
+      <p>If something isn’t working, you have a question about using the app, or you’d like to share feedback, you can reach support directly by email.</p>
+
+      <section class="support-hero" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Support by email</h2>
+          <p>Briefly tell me what happened and which device you use FuelTrackDrive on. I’ll get back to you as soon as possible.</p>
+        </div>
+        <a class="button" href="mailto:Sven.steinmann90@gmail.com?subject=FuelTrackDrive%20Support">Sven.steinmann90@gmail.com</a>
+      </section>
+
+      <section class="support-section" aria-labelledby="include-title">
+        <h2 id="include-title">Please include</h2>
+        <ul class="support-checklist">
+          <li>A short description of the problem or your question</li>
+          <li>Your iPhone model and iOS version</li>
+          <li>The FuelTrackDrive version you have installed</li>
+          <li>The steps that led to the problem</li>
+          <li>Optional: screenshots, as long as they don’t show sensitive data</li>
+        </ul>
+      </section>
+
+      <section class="support-section" aria-labelledby="quick-help-title">
+        <h2 id="quick-help-title">Quick help</h2>
+        <div class="support-grid">
+          <article>
+            <span>01</span>
+            <h3>Create a backup</h3>
+            <p>In the settings, you can export your vehicles and fuel entries as a JSON file.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Restore your data</h3>
+            <p>You can import an existing JSON backup when you set up the app again or switch devices.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Check gas stations</h3>
+            <p>If a gas station wasn’t filled in correctly, you can check its name and address in the fuel entry.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Understand consumption</h3>
+            <p>Consumption is calculated reliably once there are enough full fill-ups.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="support-section" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Where is my data stored?</summary>
+            <p>FuelTrackDrive is designed to work locally. Your vehicle, fuel and charging data is stored on your device. If iCloud is active, the app also backs it up to your own iCloud.</p>
+          </details>
+          <details>
+            <summary>Can I back up my data?</summary>
+            <p>Yes. If iCloud is active, the app backs up your data automatically. With the export in the settings, you can create a JSON file and keep it outside the app.</p>
+          </details>
+          <details>
+            <summary>Why is a consumption value sometimes missing?</summary>
+            <p>If a meaningful calculation isn’t possible yet, FuelTrackDrive waits for the next suitable full fill-up.</p>
+          </details>
+          <details>
+            <summary>Can I manage several vehicles?</summary>
+            <p>Yes. You can add several vehicles and assign each fuel entry to the right one.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="support-section" aria-labelledby="privacy-note-title">
+        <h2 id="privacy-note-title">A note on support requests</h2>
+        <p>Please don’t send complete backups or sensitive data by email unless asked. If more information is needed for troubleshooting, we’ll agree on that first.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 FuelTrackDrive</span>
+      <nav aria-label="Footer navigation">
+        <a href="support-en.html">Support</a>
+        <a href="privacy-en.html">Privacy</a>
+        <a href="terms.html" hreflang="de">Terms (German)</a>
+        <a href="imprint.html" hreflang="de">Legal notice (German)</a>
+      </nav>
+    </footer>
+    <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+  </body>
+</html>
